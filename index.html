@@ -2,34 +2,58 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#7652a8"><meta name="description" content="SENOVA — رعاية نفسية ومعرفية ووظيفية ومرافقة للمسنين وأسرهم">
-<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
-<title>SENOVA | رعاية متكاملة</title>
+<meta name="theme-color" content="#173d2d"><meta name="description" content="SENOVA — رعاية إنسانية وتأهيل ومرافقة للمسنين وأسرهم">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css"><title>SENOVA | رعاية إنسانية</title>
 </head>
 <body>
-<header class="top">
- <a class="brand" href="#home" aria-label="SENOVA">SENOVA<span>Neuropsychological Care & Rehabilitation</span></a>
- <div class="tools"><select id="lang" aria-label="Language"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option></select><button class="menu" id="menu" aria-label="Menu">☰</button></div>
- <nav id="nav"><a href="#home" data-i="home">الرئيسية</a><a href="#about" data-i="about">من نحن</a><a href="#services" data-i="services">خدماتنا</a><a href="#families" data-i="families">فضاء الأسرة</a><a href="#contact" data-i="contact">اتصل بنا</a></nav>
+<header class="topbar">
+  <a class="brand" href="#" onclick="showPage('home');return false"><span class="brand-mark">S</span><span><b>SENOVA</b><small>رعاية إنسانية · تأهيل متكامل</small></span></a>
+  <div class="top-actions"><button class="lang" id="langBtn" onclick="toggleLang()">FR</button><button class="profile" onclick="showPage('account')" aria-label="الحساب">♙</button></div>
 </header>
 <main>
-<section class="hero" id="home"><div class="hero-inner"><p class="eyebrow" data-i="eyebrow">رعاية إنسانية متخصصة للمسنين</p><h1 data-i="headline">لأن كل إنسان يستحق أن يتقدم في العمر بجودة حياة أفضل</h1><p class="lead" data-i="lead">رعاية نفسية ومعرفية ووظيفية، إعادة تأهيل ومرافقة منزلية للمسنين وأسرهم.</p><div class="actions"><a class="btn primary" href="#services" data-i="discover">اكتشف خدماتنا</a><a class="btn light" href="#contact" data-i="contactUs">تواصل معنا</a></div></div></section>
-<section class="intro" id="about"><p class="eyebrow" data-i="who">من نحن</p><h2 data-i="aboutTitle">SENOVA — رعاية متكاملة ومرافقة مستمرة</h2><p data-i="aboutText">مبادرة متخصصة تهدف إلى دعم المسنين الذين يعيشون مع اضطرابات تنكسية عصبية، ومساندة أسرهم من خلال خدمات نفسية ومعرفية ووظيفية ومرافقة تراعي احتياجات كل شخص.</p><div class="note" data-i="notice">الخدمات المعروضة للتعريف بالمشروع. لا يقدم الموقع تشخيصًا طبيًا ولا يحل محل الطبيب أو المختص.</div></section>
-<section class="services" id="services"><p class="eyebrow" data-i="ourServices">ماذا نقدم؟</p><h2 data-i="servicesTitle">خدمات SENOVA</h2><div class="cards">
-<article><div class="ico">♡</div><h3 data-i="s1">التقييم النفسي</h3><p data-i="d1">فهم الاحتياجات النفسية والانفعالية ومتابعة الحالة بالتعاون مع المختصين.</p></article>
-<article><div class="ico">◉</div><h3 data-i="s2">التأهيل المعرفي</h3><p data-i="d2">أنشطة داعمة للذاكرة والانتباه واللغة والوظائف المعرفية وفق قدرات الشخص.</p></article>
-<article><div class="ico">⌂</div><h3 data-i="s3">التأهيل الوظيفي</h3><p data-i="d3">دعم الاستقلالية والأنشطة اليومية والتكيف مع البيئة المحيطة.</p></article>
-<article><div class="ico">✿</div><h3 data-i="s4">المرافقة المنزلية</h3><p data-i="d4">مرافقة في المنزل وتوجيه الأسرة وتنسيق الدعم حسب الحاجة.</p></article>
-<article><div class="ico">♡</div><h3 data-i="s5">مرافقة الأسرة</h3><p data-i="d5">معلومات وإرشادات تساعد أفراد الأسرة على فهم الاحتياجات اليومية والتواصل الداعم.</p></article>
-<article><div class="ico">✚</div><h3 data-i="s6">التنسيق مع المختصين</h3><p data-i="d6">التعاون مع المهنيين الصحيين والاجتماعيين ضمن حدود الاختصاص.</p></article>
+<section id="home" class="page active">
+  <div class="hero">
+    <div class="hero-copy"><span class="eyebrow">معًا نحو حياة أفضل</span><h1>الرعاية تبدأ بالاهتمام</h1><p>فضاء يجمع المسن وأسرته والمختصين، من أجل مرافقة إنسانية تحفظ الكرامة وتعزز الاستقلالية وجودة الحياة.</p><button class="primary" onclick="showPage('services')">اكتشف فضاءات SENOVA <span>←</span></button></div>
+    <div class="hero-photo" role="img" aria-label="مرافقة إنسانية لمسن"></div>
+  </div>
+  <div class="section-heading"><div><span class="eyebrow">اختر فضاءك</span><h2>كيف يمكننا مساعدتك؟</h2></div><p>اضغط على الفضاء المناسب لتجد الخدمات التي تحتاجها.</p></div>
+  <div class="tiles">
+    <button class="tile" onclick="showPage('library')"><span class="tile-icon">📚</span><b>المطالعة والمكتبة</b><small>مقالات، كتب، أدلة وموارد علمية</small><span class="arrow">←</span></button>
+    <button class="tile" onclick="showPage('senior')"><span class="tile-icon">🤍</span><b>فضاء المسن</b><small>التأهيل، المتابعة والمرافقة</small><span class="arrow">←</span></button>
+    <button class="tile" onclick="showPage('family')"><span class="tile-icon">👨‍👩‍👧</span><b>فضاء الأسرة</b><small>طلب المساعدة والإرشاد الأسري</small><span class="arrow">←</span></button>
+    <button class="tile" onclick="showPage('specialists')"><span class="tile-icon">🩺</span><b>فضاء المختصين</b><small>التخصصات والتوفر المهني</small><span class="arrow">←</span></button>
+    <button class="tile" onclick="showPage('booking')"><span class="tile-icon">🗓️</span><b>حجز موعد</b><small>طلب مقابلة حضورية أو عن بُعد</small><span class="arrow">←</span></button>
+    <button class="tile" onclick="showPage('messages')"><span class="tile-icon">💬</span><b>الرسائل والتواصل</b><small>تواصل مع فريق SENOVA</small><span class="arrow">←</span></button>
+  </div>
+  <div class="feature-strip"><div class="feature-photo"></div><div><span class="eyebrow">لسنا وحدنا في هذه الرحلة</span><h2>الأسرة شريك أساسي في الرعاية</h2><p>نرافق الأسرة بالمعلومة والتوجيه والدعم، ونساعدها على فهم احتياجات المسن والتعامل معها بوعي وطمأنينة.</p><button class="outline" onclick="showPage('family')">اكتشف فضاء الأسرة</button></div></div>
+</section>
+
+<section id="services" class="page subpage"><button class="back" onclick="showPage('home')">→ الرئيسية</button><span class="eyebrow">فضاءاتنا</span><h1>خدمات SENOVA</h1><p class="lead">اختر الفضاء الذي يناسب احتياجك.</p><div class="tiles compact">
+<button class="tile" onclick="showPage('library')"><span class="tile-icon">📚</span><b>المطالعة والمكتبة</b><small>موارد معرفية وتوعوية</small></button>
+<button class="tile" onclick="showPage('senior')"><span class="tile-icon">🤍</span><b>فضاء المسن</b><small>خدمات التأهيل والمرافقة</small></button>
+<button class="tile" onclick="showPage('family')"><span class="tile-icon">👨‍👩‍👧</span><b>فضاء الأسرة</b><small>إرشاد وطلب مساعدة</small></button>
+<button class="tile" onclick="showPage('specialists')"><span class="tile-icon">🩺</span><b>المختصون</b><small>التخصصات المهنية</small></button></div></section>
+
+<section id="library" class="page subpage"><button class="back" onclick="showPage('home')">→ الرئيسية</button><span class="eyebrow">المعرفة والتوعية</span><h1>المطالعة والمكتبة</h1><p class="lead">مساحة للقراءة والتعلم حول الشيخوخة والاضطرابات التنكسية العصبية والرعاية الأسرية.</p><div class="resource-grid">
+<article class="resource"><div class="resource-img img-book"></div><div class="resource-body"><span class="tag">مقالات</span><h3>فهم التغيرات المعرفية مع التقدم في العمر</h3><p>مقالات مبسطة تساعد على التمييز بين التغيرات الطبيعية والعلامات التي تستدعي استشارة مختص.</p><button class="text-btn" onclick="demo('سيتم إضافة المقالات العلمية الموثقة وروابط مصادرها في النسخة المنشورة.')">استكشف المقالات ←</button></div></article>
+<article class="resource"><div class="resource-img img-reading"></div><div class="resource-body"><span class="tag">كتب وأدلة</span><h3>مكتبة الأسرة والمرافق</h3><p>أدلة عملية حول التواصل، الرعاية اليومية، وتهيئة البيئة المنزلية.</p><button class="text-btn" onclick="demo('ستُضاف الكتب والأدلة بعد مراجعة حقوق النشر ومصادرها.')">تصفح المكتبة ←</button></div></article>
+<article class="resource"><div class="resource-img img-brain"></div><div class="resource-body"><span class="tag">موارد علمية</span><h3>التأهيل النفسي والمعرفي</h3><p>معلومات حول الذاكرة والانتباه والوظائف التنفيذية والتكيف النفسي.</p><button class="text-btn" onclick="demo('سيتم نشر موارد علمية مراجعة من مختصين.')">اقرأ المزيد ←</button></div></article>
 </div></section>
-<section class="family" id="families"><p class="eyebrow" data-i="familyEyebrow">معًا من أجل رعاية أفضل</p><h2 data-i="familyTitle">الأسرة شريك أساسي</h2><p data-i="familyText">نؤمن أن فهم الأسرة لاحتياجات المسن ومشاركتها في الرعاية يعززان الاستمرارية وجودة الحياة.</p><a class="btn primary" href="#contact" data-i="ask">اطلبوا معلومات</a></section>
-<section class="contact" id="contact"><p class="eyebrow" data-i="contactEyebrow">نحن هنا للاستماع إليكم</p><h2 data-i="contactTitle">تواصلوا مع SENOVA</h2><p data-i="location">عنابة – الجزائر</p><div class="contact-grid">
-<a class="contact-card" href="tel:0671648128"><b>☎</b><span data-i="phone1">الهاتف الأول</span><strong>0671648128</strong></a>
-<a class="contact-card" href="tel:0780787431"><b>☎</b><span data-i="phone2">الهاتف الثاني</span><strong>0780787431</strong></a>
-<a class="contact-card" href="mailto:chaimaabrinis34@gmail.com"><b>✉</b><span data-i="email">البريد الإلكتروني</span><strong>chaimaabrinis34@gmail.com</strong></a>
-</div><p class="small" data-i="privacy">يرجى عدم إرسال ملفات طبية أو معلومات صحية حساسة عبر البريد أو الهاتف قبل توفير قناة آمنة ومخصصة لذلك.</p></section>
+
+<section id="senior" class="page subpage"><button class="back" onclick="showPage('home')">→ الرئيسية</button><span class="eyebrow">فضاء المسن</span><h1>أنت محور الرعاية</h1><p class="lead">خدمات تهدف إلى دعم القدرات والمحافظة على الاستقلالية والكرامة.</p><div class="info-cards"><article><b>التقييم والمتابعة</b><p>التعرف على الاحتياجات النفسية والمعرفية والوظيفية بالتنسيق مع المختصين.</p></article><article><b>التأهيل النفسي والمعرفي</b><p>أنشطة وتمارين ملائمة للفرد وفق تقييم وخطة يشرف عليها مختص.</p></article><article><b>المرافقة المنزلية</b><p>مرافقة ودعم في البيئة المنزلية وفق طبيعة الاحتياجات.</p></article></div><button class="primary" onclick="showPage('booking')">اطلب موعدًا</button></section>
+
+<section id="family" class="page subpage"><button class="back" onclick="showPage('home')">→ الرئيسية</button><span class="eyebrow">فضاء الأسرة</span><h1>لسنا وحدكم</h1><p class="lead">يمكن للأسرة طلب المساعدة أو حجز مقابلة إرشادية عن بُعد.</p><div class="feature-strip small"><div class="feature-photo family-photo"></div><div><h2>كيف نساعدكم؟</h2><ul><li>إرشادات للتعامل اليومي والتواصل.</li><li>التوجيه حول تهيئة المنزل وتقليل المخاطر.</li><li>مرافقة الأسرة ودعم مقدمي الرعاية.</li><li>طلب مقابلة عن بُعد بعد تأكيد الموعد.</li></ul><button class="primary" onclick="showPage('booking')">طلب مقابلة أسرية</button></div></div><form class="form-card" onsubmit="demo('هذا نموذج تجريبي. لن تُرسل البيانات أو تُخزّن قبل ربط خادم آمن.');return false"><h3>طلب مساعدة أولي</h3><label>الاسم<input required placeholder="الاسم الكامل"></label><label>رقم الهاتف<input required type="tel" placeholder="رقم للتواصل"></label><label>نوع المساعدة<select><option>إرشاد أسري</option><option>مرافقة منزلية</option><option>مقابلة عن بُعد</option><option>معلومات حول الخدمات</option></select></label><label>رسالتك<textarea placeholder="اكتب طلبك دون إدراج تفاصيل طبية حساسة"></textarea></label><button class="primary">إرسال الطلب التجريبي</button><small class="notice">النموذج تجريبي حاليًا ولا يرسل معلومات فعلية.</small></form></section>
+
+<section id="specialists" class="page subpage"><button class="back" onclick="showPage('home')">→ الرئيسية</button><span class="eyebrow">فضاء المختصين</span><h1>فريق متعدد التخصصات</h1><p class="lead">سيضم الدليل المختصين المشاركين وتخصصاتهم وأوقات توفرهم بعد التحقق من بياناتهم واتفاقهم مع المؤسسة.</p><div class="info-cards"><article><b>علم النفس العيادي</b><p>المرافقة النفسية والإرشاد.</p></article><article><b>التأهيل المعرفي</b><p>الذاكرة والانتباه والوظائف المعرفية.</p></article><article><b>التأهيل الوظيفي</b><p>دعم أنشطة الحياة اليومية والاستقلالية.</p></article></div><button class="outline" onclick="showPage('booking')">عرض طلب موعد</button><p class="notice">لا تُعرض حاليًا أسماء أو مواعيد مختصين غير مؤكدة.</p></section>
+
+<section id="booking" class="page subpage"><button class="back" onclick="showPage('home')">→ الرئيسية</button><span class="eyebrow">المواعيد</span><h1>احجز موعدك</h1><p class="lead">اختر نوع الخدمة وأرسل طلبك؛ ستُعرض الأوقات المتاحة بعد ربط جدول المختصين الفعلي.</p><form class="form-card" onsubmit="demo('تم اختبار النموذج فقط. الحجز غير مؤكد ولن يُرسل قبل تفعيل نظام المواعيد.');return false"><label>أنا <select required><option>أحد أفراد الأسرة</option><option>المسن</option></select></label><label>نوع المقابلة <select required><option>مقابلة عن بُعد</option><option>مقابلة حضورية</option><option>طلب مرافقة منزلية</option></select></label><label>التخصص المطلوب <select><option>علم النفس العيادي</option><option>التأهيل المعرفي</option><option>التأهيل الوظيفي</option><option>إرشاد أسري</option></select></label><label>التاريخ المفضل<input type="date"></label><label>ملاحظات غير طبية<textarea placeholder="اكتب أي تفاصيل تنظيمية"></textarea></label><button class="primary">متابعة طلب الموعد</button><small class="notice">لا توجد حاليًا مواعيد حقيقية متصلة بجدول المختصين.</small></form><div class="payment-note"><b>الدفع الإلكتروني</b><p>سيُضاف بعد تفعيل بوابة دفع معتمدة، مع تأكيد السعر والموعد وسياسة الإلغاء قبل الدفع. لا تُدخل بيانات بطاقتك في هذه النسخة.</p></div></section>
+
+<section id="messages" class="page subpage"><button class="back" onclick="showPage('home')">→ الرئيسية</button><span class="eyebrow">التواصل</span><h1>راسل فريق SENOVA</h1><p class="lead">يمكنك التواصل للاستفسار عن الخدمات أو طريقة الاستفادة منها.</p><div class="contact-options"><a href="tel:0671648128">☎ 0671648128</a><a href="tel:0780787431">☎ 0780787431</a><a href="mailto:chaimaabrinis34@gmail.com">✉ chaimaabrinis34@gmail.com</a></div><p class="notice">الرسائل الداخلية الخاصة ستحتاج إلى حسابات آمنة وخادم قبل تفعيلها. لا ترسل معلومات صحية حساسة عبر البريد أو هذه النسخة التجريبية.</p></section>
+
+<section id="account" class="page subpage"><button class="back" onclick="showPage('home')">→ الرئيسية</button><span class="eyebrow">الحساب</span><h1>فضاء المستخدم</h1><p class="lead">تسجيل الدخول وإنشاء الحسابات من الميزات التي ستُفعّل بعد إعداد خادم آمن وإدارة الصلاحيات.</p><div class="info-cards"><article><b>حساب المسن أو الأسرة</b><p>متابعة الطلبات والمواعيد والرسائل.</p></article><article><b>حساب المختص</b><p>إدارة الملف المهني وجدول التوفر.</p></article></div><p class="notice">تسجيل الدخول غير مفعّل في النسخة التجريبية.</p></section>
 </main>
-<footer><strong>SENOVA</strong><p data-i="tagline">رعاية متكاملة · مرافقة مستمرة · جودة حياة</p><small>© <span id="year"></span> SENOVA</small></footer>
+<footer><b>SENOVA</b><span>لأن كل إنسان يستحق أن يتقدم في العمر بكرامة.</span><span>عنابة · الجزائر</span><div class="footer-links"><button onclick="showPage('messages')">اتصل بنا</button><button onclick="showPage('library')">المكتبة</button><button onclick="showPage('booking')">المواعيد</button></div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
 <script src="app.js"></script>
 </body></html>
