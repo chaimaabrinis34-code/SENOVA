@@ -1,60 +1,35 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SENOVA | الرعاية النفسية والتأهيل</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#faf8ff;color:#30264b}
-header{background:#fff;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:27px;font-weight:bold;color:#7652a8}
-nav a{margin:8px;color:#594477;text-decoration:none}
-.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#eee5fa,#f9f4ed)}
-h1{font-size:36px;color:#65458f}
-.hero p{font-size:19px;line-height:1.9}
-.btn{display:inline-block;background:#7652a8;color:white;padding:13px 25px;border-radius:25px;text-decoration:none;margin:10px}
-section{padding:45px 7%;text-align:center}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:white;padding:25px;border-radius:18px;box-shadow:0 3px 15px #ddd}
-.card h3{color:#7652a8}
-footer{background:#382b50;color:white;padding:25px;text-align:center}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#7652a8"><meta name="description" content="SENOVA — رعاية نفسية ومعرفية ووظيفية ومرافقة للمسنين وأسرهم">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>SENOVA | رعاية متكاملة</title>
 </head>
 <body>
-<header>
-<div class="logo">SENOVA</div>
-<nav>
-<a href="#home">الرئيسية</a>
-<a href="#services">خدماتنا</a>
-<a href="#about">من نحن</a>
-<a href="#contact">اتصل بنا</a>
-</nav>
+<header class="top">
+ <a class="brand" href="#home" aria-label="SENOVA">SENOVA<span>Neuropsychological Care & Rehabilitation</span></a>
+ <div class="tools"><select id="lang" aria-label="Language"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option></select><button class="menu" id="menu" aria-label="Menu">☰</button></div>
+ <nav id="nav"><a href="#home" data-i="home">الرئيسية</a><a href="#about" data-i="about">من نحن</a><a href="#services" data-i="services">خدماتنا</a><a href="#families" data-i="families">فضاء الأسرة</a><a href="#contact" data-i="contact">اتصل بنا</a></nav>
 </header>
-<div class="hero" id="home">
-<h1>رعاية متكاملة · مرافقة مستمرة · جودة حياة</h1>
-<p>رعاية نفسية ومعرفية ووظيفية متخصصة للمسنين المصابين بالاضطرابات التنكسية العصبية، ومرافقة أسرهم.</p>
-<a class="btn" href="#services">اكتشف خدماتنا</a>
-</div>
-<section id="about">
-<h2>مرحبًا بكم في SENOVA</h2>
-<p>مؤسسة للرعاية والتأهيل النفسي والمعرفي والوظيفي، تهدف إلى دعم المسنين ومرافقة أسرهم.</p>
-</section>
-<section id="services">
-<h2>خدماتنا</h2>
-<div class="cards">
-<div class="card"><h3>التقييم النفسي</h3><p>متابعة الجوانب النفسية والانفعالية.</p></div>
-<div class="card"><h3>التأهيل المعرفي</h3><p>أنشطة تستهدف الذاكرة والانتباه والإدراك.</p></div>
-<div class="card"><h3>التأهيل الوظيفي</h3><p>دعم الاستقلالية والأنشطة اليومية.</p></div>
-<div class="card"><h3>المرافقة المنزلية</h3><p>مرافقة المسن ودعم الأسرة في المنزل.</p></div>
-</div>
-</section>
-<section id="contact">
-<h2>تواصلوا معنا</h2>
-<p>عنابة – الجزائر</p>
-<p>قريبًا: طلب المواعيد والتواصل مع فريق SENOVA.</p>
-</section>
-<footer>© SENOVA – Neuropsychological Care & Rehabilitation</footer>
-</body>
-</html>
+<main>
+<section class="hero" id="home"><div class="hero-inner"><p class="eyebrow" data-i="eyebrow">رعاية إنسانية متخصصة للمسنين</p><h1 data-i="headline">لأن كل إنسان يستحق أن يتقدم في العمر بجودة حياة أفضل</h1><p class="lead" data-i="lead">رعاية نفسية ومعرفية ووظيفية، إعادة تأهيل ومرافقة منزلية للمسنين وأسرهم.</p><div class="actions"><a class="btn primary" href="#services" data-i="discover">اكتشف خدماتنا</a><a class="btn light" href="#contact" data-i="contactUs">تواصل معنا</a></div></div></section>
+<section class="intro" id="about"><p class="eyebrow" data-i="who">من نحن</p><h2 data-i="aboutTitle">SENOVA — رعاية متكاملة ومرافقة مستمرة</h2><p data-i="aboutText">مبادرة متخصصة تهدف إلى دعم المسنين الذين يعيشون مع اضطرابات تنكسية عصبية، ومساندة أسرهم من خلال خدمات نفسية ومعرفية ووظيفية ومرافقة تراعي احتياجات كل شخص.</p><div class="note" data-i="notice">الخدمات المعروضة للتعريف بالمشروع. لا يقدم الموقع تشخيصًا طبيًا ولا يحل محل الطبيب أو المختص.</div></section>
+<section class="services" id="services"><p class="eyebrow" data-i="ourServices">ماذا نقدم؟</p><h2 data-i="servicesTitle">خدمات SENOVA</h2><div class="cards">
+<article><div class="ico">♡</div><h3 data-i="s1">التقييم النفسي</h3><p data-i="d1">فهم الاحتياجات النفسية والانفعالية ومتابعة الحالة بالتعاون مع المختصين.</p></article>
+<article><div class="ico">◉</div><h3 data-i="s2">التأهيل المعرفي</h3><p data-i="d2">أنشطة داعمة للذاكرة والانتباه واللغة والوظائف المعرفية وفق قدرات الشخص.</p></article>
+<article><div class="ico">⌂</div><h3 data-i="s3">التأهيل الوظيفي</h3><p data-i="d3">دعم الاستقلالية والأنشطة اليومية والتكيف مع البيئة المحيطة.</p></article>
+<article><div class="ico">✿</div><h3 data-i="s4">المرافقة المنزلية</h3><p data-i="d4">مرافقة في المنزل وتوجيه الأسرة وتنسيق الدعم حسب الحاجة.</p></article>
+<article><div class="ico">♡</div><h3 data-i="s5">مرافقة الأسرة</h3><p data-i="d5">معلومات وإرشادات تساعد أفراد الأسرة على فهم الاحتياجات اليومية والتواصل الداعم.</p></article>
+<article><div class="ico">✚</div><h3 data-i="s6">التنسيق مع المختصين</h3><p data-i="d6">التعاون مع المهنيين الصحيين والاجتماعيين ضمن حدود الاختصاص.</p></article>
+</div></section>
+<section class="family" id="families"><p class="eyebrow" data-i="familyEyebrow">معًا من أجل رعاية أفضل</p><h2 data-i="familyTitle">الأسرة شريك أساسي</h2><p data-i="familyText">نؤمن أن فهم الأسرة لاحتياجات المسن ومشاركتها في الرعاية يعززان الاستمرارية وجودة الحياة.</p><a class="btn primary" href="#contact" data-i="ask">اطلبوا معلومات</a></section>
+<section class="contact" id="contact"><p class="eyebrow" data-i="contactEyebrow">نحن هنا للاستماع إليكم</p><h2 data-i="contactTitle">تواصلوا مع SENOVA</h2><p data-i="location">عنابة – الجزائر</p><div class="contact-grid">
+<a class="contact-card" href="tel:0671648128"><b>☎</b><span data-i="phone1">الهاتف الأول</span><strong>0671648128</strong></a>
+<a class="contact-card" href="tel:0780787431"><b>☎</b><span data-i="phone2">الهاتف الثاني</span><strong>0780787431</strong></a>
+<a class="contact-card" href="mailto:chaimaabrinis34@gmail.com"><b>✉</b><span data-i="email">البريد الإلكتروني</span><strong>chaimaabrinis34@gmail.com</strong></a>
+</div><p class="small" data-i="privacy">يرجى عدم إرسال ملفات طبية أو معلومات صحية حساسة عبر البريد أو الهاتف قبل توفير قناة آمنة ومخصصة لذلك.</p></section>
+</main>
+<footer><strong>SENOVA</strong><p data-i="tagline">رعاية متكاملة · مرافقة مستمرة · جودة حياة</p><small>© <span id="year"></span> SENOVA</small></footer>
+<script src="app.js"></script>
+</body></html>
